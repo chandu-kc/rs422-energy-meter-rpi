@@ -1,0 +1,20 @@
+Jul 01 13:30:57 raspberrypi python3[1214]: ─── Selec EM2M ───
+Jul 01 13:30:57 raspberrypi python3[1214]: total_active_energy_kwh       :      0.350
+Jul 01 13:30:57 raspberrypi python3[1214]: import_active_energy          :      0.350
+Jul 01 13:30:57 raspberrypi python3[1214]: export_active_energy          :      0.000
+Jul 01 13:30:57 raspberrypi python3[1214]: total_reactive_energy         :      0.030
+Jul 01 13:30:57 raspberrypi python3[1214]: import_reactive_energy        :      0.000
+Jul 01 13:30:57 raspberrypi python3[1214]: export_reactive_energy        :      0.030
+Jul 01 13:30:57 raspberrypi python3[1214]: apparent_energy               :      0.360
+Jul 01 13:30:57 raspberrypi python3[1214]: active_power                  :      0.013
+Jul 01 13:30:57 raspberrypi python3[1214]: reactive_power                :     -0.001
+Jul 01 13:30:57 raspberrypi python3[1214]: apparent_power                :      0.013
+Jul 01 13:30:57 raspberrypi python3[1214]: voltage_ln                    :    219.140
+Jul 01 13:30:57 raspberrypi python3[1214]: current                       :      0.061
+Jul 01 13:30:57 raspberrypi python3[1214]: power_factor                  :      1.000
+Jul 01 13:30:57 raspberrypi python3[1214]: frequency                     :     50.130
+Jul 01 13:30:57 raspberrypi python3[1214]: max_demand_active_power       :      0.075
+Jul 01 13:30:57 raspberrypi python3[1214]: max_demand_reactive_power     :      0.015
+Jul 01 13:30:57 raspberrypi python3[1214]: max_demand_apparent_power     :      0.076
+Jul 01 13:30:57 raspberrypi python3[1214]: ──────────────────
+Jul 01 13:30:57 raspberrypi python3[1214]: ➜ Pushed to Node‑RED  (HTTP 200)
